@@ -25,7 +25,7 @@ Give the **entire archive** to the Muse that currently runs your WeChat bridge, 
 
 See [SKILL.md](SKILL.md) for installation and rollback steps, and [SECURITY.md](SECURITY.md) for permissions, network access, and model provenance.
 
-## What waiting time was optimized
+## Send/receive latency optimizations
 
 - The "typing" indicator used to wait on a ticket and a network request. It is now fired asynchronously, capped at 3 seconds, and does not occupy the Hook's output or locks. Disable it with `ILINK_TYPING=0`.
 - Warm standby checks went from every 5 seconds to 0.2 seconds by default, with a heartbeat written every 2 seconds. It exits after 180 seconds idle or 1800 seconds total; the original environment variables still apply. This only checks local files and does not increase WeChat polling frequency.
