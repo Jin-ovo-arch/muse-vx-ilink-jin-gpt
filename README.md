@@ -1,3 +1,5 @@
+**[简体中文](README.md) | [English](README.en.md)**
+
 # muse-vx-ilink · 低延迟与语音版
 
 原作者：抖音 @一只阿风 · [上游 30110b9](https://github.com/Afeng-ovo/muse-vx-ilink/tree/30110b91bd73ded06bd5bb98a5e1d6651105484f)
