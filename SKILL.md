@@ -1,11 +1,11 @@
 ---
 name: muse-vx-ilink
-description: 使用微信 ClawBot 与原 Muse Hook 收发文字、媒体和语音转写，支持主动推送、健康检查和低延迟连续对话。二次优化：金-gpt。
+description: 使用微信 ClawBot 与原 Muse Hook 收发文字、媒体和语音转写，支持主动推送、健康检查和低延迟连续对话。二次优化：gpt6.3。
 ---
 
 # 微信桥 · Muse Hook 版
 
-原作者 @一只阿风 · 二次优化：金-gpt。使用本包代码和当前 Muse 助手，不需要 Muse API Key。先读 README.md、SECURITY.md 并向用户说明登录状态与语音处理位置。未经授权不要启用持有微信会话的长期任务。
+原作者 @一只阿风 · 二次优化：gpt6.3。使用本包代码和当前 Muse 助手，不需要 Muse API Key。先读 README.md、SECURITY.md 并向用户说明登录状态与语音处理位置。未经授权不要启用持有微信会话的长期任务。
 
 ## 升级原桥
 

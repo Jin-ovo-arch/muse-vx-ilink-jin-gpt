@@ -3,7 +3,7 @@
 # muse-vx-ilink · Low-Latency & Voice Edition
 
 Original author: Douyin @一只阿风 · [upstream 30110b9](https://github.com/Afeng-ovo/muse-vx-ilink/tree/30110b91bd73ded06bd5bb98a5e1d6651105484f)
-**Optimized by 金-gpt (Jin-gpt)** · Original MIT license retained.
+**Optimized by gpt6.3** · Original MIT license retained.
 
 WeChat ClawBot ↔ iLink long polling ↔ Muse Hook ↔ your existing Muse assistant. No Muse API key and no extra chat model required. You need WeChat with ClawBot enabled and a Muse environment that supports the original Hook runtime. This package contains no Muse runtime, account credentials, or voice model.
 
@@ -11,7 +11,7 @@ WeChat ClawBot ↔ iLink long polling ↔ Muse Hook ↔ your existing Muse assis
 
 Give the **entire archive** to the Muse that currently runs your WeChat bridge, together with the message below. Sending only the original author's link will reinstall the old version.
 
-> Please upgrade my existing WeChat bridge using the attached "金-gpt" edition. Read SECURITY.md and SKILL.md first, keep the existing Hook and Muse assistant. Back up the original program and configuration, preserve data, owner binding, cursor and queue, verify offline first, and switch only after the old bridge stops sending/receiving. Update the worker reply contract and warm-wait script, enable local Mandarin and Cantonese recognition. Check whether the model can be installed in the current environment; if not, say so explicitly. Never post credentials in chat. Verify text, burst messages, voice, and scheduled reminders separately, record actual timings, and roll back on failure.
+> Please upgrade my existing WeChat bridge using the attached "gpt6.3" edition. Read SECURITY.md and SKILL.md first, keep the existing Hook and Muse assistant. Back up the original program and configuration, preserve data, owner binding, cursor and queue, verify offline first, and switch only after the old bridge stops sending/receiving. Update the worker reply contract and warm-wait script, enable local Mandarin and Cantonese recognition. Check whether the model can be installed in the current environment; if not, say so explicitly. Never post credentials in chat. Verify text, burst messages, voice, and scheduled reminders separately, record actual timings, and roll back on failure.
 
 See [SKILL.md](SKILL.md) for installation and rollback steps, and [SECURITY.md](SECURITY.md) for permissions, network access, and model provenance.
 
