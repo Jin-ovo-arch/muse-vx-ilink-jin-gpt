@@ -1,11 +1,13 @@
-**[简体中文](README.md) | [English](README.en.md)**
+# muse-vx-ilink · V2 云端常驻、低延迟与语音版
 
-# muse-vx-ilink · 低延迟与语音版
+**[简体中文](README.md) | [English](README.en.md)**
 
 原作者：抖音 @一只阿风 · [上游 30110b9](https://github.com/Afeng-ovo/muse-vx-ilink/tree/30110b91bd73ded06bd5bb98a5e1d6651105484f)
 **二次优化：gpt6.3** · 保留原 MIT 许可。
 
 微信 ClawBot ↔ iLink 长轮询 ↔ Muse Hook ↔ 原来的 Muse 助手。需要微信已开通 ClawBot。
+
+**V2 安装请先看 [V2.md](V2.md)**。新增独立常驻收件和断线恢复；绑定者单独发送「桥测试」可直接验证连接。原有聊天由 Muse 云端 worker 回复，仍依赖 Muse 的 Hook 调度。下文的历史测试数据只针对 V1。
 
 ## 没装过原版
 
@@ -15,13 +17,13 @@
 帮我用muse-vx-ilink-jin-gpt把微信接入你，github仓库链接：https://github.com/Jin-ovo-arch/muse-vx-ilink-jin-gpt
 ```
 
-剩下的 Muse 全包：装依赖、出二维码、绑定、起驱动、验证。你只做两件事：**扫码**，然后**给机器人发首条消息**完成绑定。前提：微信已开通 ClawBot（微信「我 → 设置 → 插件 → 微信 ClawBot」能看到入口）。
+剩下的 Muse 全包：装依赖、出二维码、绑定、起常驻监听、验证。你只做两件事：**扫码**，然后**给机器人发首条消息**完成绑定。前提：微信已开通 ClawBot（微信「我 → 设置 → 插件 → 微信 ClawBot」能看到入口）。
 
 ## 已经装过原版
 
 在本仓库文件列表里点开 `muse-vx-ilink-jin-gpt.zip` 下载，把**整个压缩包**交给原来运行微信桥的 Muse，附上下面的话。只发原作者链接会装回旧版。
 
-> 请用附件里的「gpt6.3」版升级现有微信桥。先读 SECURITY.md 和 SKILL.md，保留原 Hook 与 Muse 助手。备份原程序和配置，保留 data、主人绑定、游标和队列，先离线验证，旧桥停止收发后再切换。更新 worker 回复契约和热等待脚本，启用本地普通话、粤语识别。检查模型能否装入当前环境，不能安装就明确说明。不要把凭证发到聊天。请分别验证文字、连发、语音、定时提醒，记录实际耗时，失败时回退。
+> 请用附件里的「gpt6.3」版升级现有微信桥。先读 V2.md、SECURITY.md 和 SKILL.md，按 V2.md 启用常驻服务，保留原 Hook 与 Muse 助手。备份原程序和配置，保留 data、主人绑定、游标和队列，先离线验证，旧桥停止收发后再切换。更新 worker 回复契约和热等待脚本，启用本地普通话、粤语识别。检查模型能否装入当前环境，不能安装就明确说明。不要把凭证发到聊天。请分别验证文字、连发、语音、定时提醒，记录实际耗时，失败时回退。
 
 安装和回滚步骤见 [SKILL.md](SKILL.md)，权限、网络和模型来源见 [SECURITY.md](SECURITY.md)。
 

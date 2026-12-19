@@ -1,11 +1,13 @@
 **[简体中文](README.md) | [English](README.en.md)**
 
-# muse-vx-ilink · Low-Latency & Voice Edition
+# muse-vx-ilink · V2 Cloud-Resident, Low-Latency & Voice Edition
 
 Original author: Douyin @一只阿风 · [upstream 30110b9](https://github.com/Afeng-ovo/muse-vx-ilink/tree/30110b91bd73ded06bd5bb98a5e1d6651105484f)
 **Optimized by gpt6.3** · Original MIT license retained.
 
 WeChat ClawBot ↔ iLink long polling ↔ Muse Hook ↔ your existing Muse assistant. You need WeChat with ClawBot enabled.
+
+**For V2 installation, read [V2.md](V2.md) first** (Chinese). V2 adds an independent resident receiver with reconnect/restart recovery, so messages keep flowing after you close the Muse app or turn off your phone's VPN. The bound owner can send 「桥测试」 alone to verify the connection directly.
 
 ## Never installed the original?
 
