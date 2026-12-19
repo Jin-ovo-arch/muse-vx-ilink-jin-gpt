@@ -5,7 +5,7 @@
 原作者：抖音 @一只阿风 · [上游 30110b9](https://github.com/Afeng-ovo/muse-vx-ilink/tree/30110b91bd73ded06bd5bb98a5e1d6651105484f)
 **二次优化：gpt6.3** · 保留原 MIT 许可。
 
-微信 ClawBot ↔ iLink 长轮询 ↔ Muse Hook ↔ 原来的 Muse 助手。无需 Muse API Key，无额外聊天模型。需要微信已开通 ClawBot、Muse 支持原 Hook 运行环境。包内不含 Muse 运行时、账号凭证或语音模型。
+微信 ClawBot ↔ iLink 长轮询 ↔ Muse Hook ↔ 原来的 Muse 助手。需要微信已开通 ClawBot。
 
 ## 没装过原版
 

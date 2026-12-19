@@ -5,7 +5,7 @@
 Original author: Douyin @一只阿风 · [upstream 30110b9](https://github.com/Afeng-ovo/muse-vx-ilink/tree/30110b91bd73ded06bd5bb98a5e1d6651105484f)
 **Optimized by gpt6.3** · Original MIT license retained.
 
-WeChat ClawBot ↔ iLink long polling ↔ Muse Hook ↔ your existing Muse assistant. No Muse API key and no extra chat model required. You need WeChat with ClawBot enabled and a Muse environment that supports the original Hook runtime. This package contains no Muse runtime, account credentials, or voice model.
+WeChat ClawBot ↔ iLink long polling ↔ Muse Hook ↔ your existing Muse assistant. You need WeChat with ClawBot enabled.
 
 ## Never installed the original?
 
