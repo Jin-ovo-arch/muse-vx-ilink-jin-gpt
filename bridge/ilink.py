@@ -1344,10 +1344,17 @@ def cmd_poll():
     except Exception as e:
         print(f"POLL_ERROR:{e}")
         return 1
-    if data.get("code") == -14:
+    if not isinstance(data, dict):
+        print("POLL_ERROR:bad_response")
+        return 1
+    if -14 in (data.get("code"), data.get("errcode"), data.get("ret")):
         return _report_token_status()
-    if data.get("code", 0) == 0:
-        _clear_token_stale()
+    if (any(data.get(k) not in (0, None) for k in ("code", "ret", "errcode"))
+            or not any(k in data for k in ("msgs", "get_updates_buf", "code", "ret"))
+            or not isinstance(data.get("msgs") or [], list)):
+        print("POLL_ERROR:upstream")
+        return 1
+    _clear_token_stale()
     received_at_ms = time.time_ns() // 1_000_000
     new_buf = data.get("get_updates_buf") or buf
     fresh, new_ids = filter_seen(data.get("msgs") or [])
@@ -1523,6 +1530,10 @@ def cmd_commit():
     except Exception as e:
         print(f"COMMIT_ERROR:bad stdin: {e}")
         return 1
+    return commit_payload(payload)
+
+
+def commit_payload(payload):
     if not isinstance(payload, dict):
         print("COMMIT_ERROR:payload must be an object")
         return 1
@@ -2197,6 +2208,7 @@ def cmd_claim():
             print("NO_BATCH")
             return 0
         os.utime(proc)
+        _record_worker_event("claim")
         print(_public_batch(batch["msgs"]))
         return 0
 
@@ -2242,9 +2254,21 @@ def cmd_reply(expected_id):
     if isinstance(received, int):
         print(f"before_send_ms={start - received} send_ms={time.time_ns() // 1_000_000 - start}",
               file=sys.stderr)
+    _record_worker_event("sent" if rc == 0 else "send-failed")
     if rc == 0:
         os.unlink(path)
     return rc
+
+
+def _record_worker_event(name):
+    state = _hook_state_dir()
+    if os.path.exists(os.path.join(state, "ilink-v2.enabled")):
+        try:
+            path = os.path.join(state, "ilink-v2-" + name)
+            with open(path, "a"):
+                os.utime(path)
+        except OSError:
+            pass
 
 
 def _typing_ticket(to_user_id, token, force=False):
