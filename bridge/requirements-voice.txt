@@ -1,0 +1,4 @@
+# Local ASR only. No cloud transcription or API key.
+numpy>=1.24,<3
+pilk==0.2.4
+sherpa-onnx==1.13.8
