@@ -7,6 +7,16 @@ Original author: Douyin @一只阿风 · [upstream 30110b9](https://github.com/A
 
 WeChat ClawBot ↔ iLink long polling ↔ Muse Hook ↔ your existing Muse assistant. No Muse API key and no extra chat model required. You need WeChat with ClawBot enabled and a Muse environment that supports the original Hook runtime. This package contains no Muse runtime, account credentials, or voice model.
 
+## Never installed the original?
+
+Send this line to your Muse:
+
+```
+帮我用muse-vx-ilink-jin-gpt把微信接入你，github仓库链接：https://github.com/Jin-ovo-arch/muse-vx-ilink-jin-gpt
+```
+
+Muse handles the rest: dependencies, QR code, binding, driver, verification. You only do two things: **scan the QR code**, then **send the bot its first message** to finish binding. Requires WeChat ClawBot enabled (Me → Settings → Plugins → WeChat ClawBot).
+
 ## Already running the original version?
 
 Give the **entire archive** to the Muse that currently runs your WeChat bridge, together with the message below. Sending only the original author's link will reinstall the old version.

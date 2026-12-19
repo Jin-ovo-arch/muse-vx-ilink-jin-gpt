@@ -7,6 +7,16 @@
 
 微信 ClawBot ↔ iLink 长轮询 ↔ Muse Hook ↔ 原来的 Muse 助手。无需 Muse API Key，无额外聊天模型。需要微信已开通 ClawBot、Muse 支持原 Hook 运行环境。包内不含 Muse 运行时、账号凭证或语音模型。
 
+## 没装过原版
+
+把这句话发给你的 Muse：
+
+```
+帮我用muse-vx-ilink-jin-gpt把微信接入你，github仓库链接：https://github.com/Jin-ovo-arch/muse-vx-ilink-jin-gpt
+```
+
+剩下的 Muse 全包：装依赖、出二维码、绑定、起驱动、验证。你只做两件事：**扫码**，然后**给机器人发首条消息**完成绑定。前提：微信已开通 ClawBot（微信「我 → 设置 → 插件 → 微信 ClawBot」能看到入口）。
+
 ## 已经装过原版
 
 把**整个压缩包**交给原来运行微信桥的 Muse，附上下面的话。只发原作者链接会装回旧版。
