@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+bridge/data/
+bridge/venv/
+bridge/models/
+.venv/
