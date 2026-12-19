@@ -19,7 +19,7 @@ Muse handles the rest: dependencies, QR code, binding, driver, verification. You
 
 ## Already running the original version?
 
-Download `muse-vx-ilink-jin-gpt.zip` from this repository's file list and give the **entire archive** to the Muse that currently runs your WeChat bridge, together with the message below. Sending only the original author's link will reinstall the old version.
+Give the **entire archive** to the Muse that currently runs your WeChat bridge, together with the message below. Sending only the original author's link will reinstall the old version.
 
 > Please upgrade my existing WeChat bridge using the attached "gpt6.3" edition. Read SECURITY.md and SKILL.md first, keep the existing Hook and Muse assistant. Back up the original program and configuration, preserve data, owner binding, cursor and queue, verify offline first, and switch only after the old bridge stops sending/receiving. Update the worker reply contract and warm-wait script, enable local Mandarin and Cantonese recognition. Check whether the model can be installed in the current environment; if not, say so explicitly. Never post credentials in chat. Verify text, burst messages, voice, and scheduled reminders separately, record actual timings, and roll back on failure.
 
